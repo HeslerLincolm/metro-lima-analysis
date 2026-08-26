@@ -175,29 +175,30 @@ Las estaciones **Gamarra**, **Bayóvar**, **La Cultura**, **Villa El Salvador** 
 metro-lima-analysis/
 ├── data/
 │   ├── raw/
-│   │   └── afluencia_ositran_original.xlsx   # Dato crudo, sin procesar
+│   │   └── afluencia_ositran_original.xlsx   
 │   └── processed/
-│       ├── afluencia_linea1_limpia.csv       # Dataset limpio (Git LFS)
-│       ├── lambda_estacion_hora.csv          # Tasa de llegada por estación-hora
-│       └── resultados_simulacion_escenarios.csv  # Resultados de la simulación
+│       ├── afluencia_linea1_limpia.csv       
+│       ├── lambda_estacion_hora.csv          
+│       └── resultados_simulacion_escenarios.csv  
 ├── sql/
 │   ├── 01_create_database.sql
-│   ├── 02_create_schema.sql          # incluye índice de optimización
+│   ├── 02_create_schema.sql          
 │   ├── 03_load_dimensiones.sql
 │   ├── 04_staging_y_carga.sql
-│   ├── 05_verificaciones.sql
+│   ├── 05_consultas.sql
 │   ├── 06_carga_simulacion_escenarios.sql
 │   ├── 07_stored_procedures.sql
 │   └── 08_vistas_powerbi.sql
 ├── python/
 │   ├── conexion_sql.py
 │   ├── calcular_lambda.py
-│   └── simulacion_colas.py
+│   ├── simulacion_colas.py
+│   └── requirements.txt
 ├── powerbi/
 │   └── dashboard_metro_lima.pbix
 ├── docs/
 │   └── diccionario_datos.md
-└── requirements.txt
+└── README.md
 ```
 
 ---
