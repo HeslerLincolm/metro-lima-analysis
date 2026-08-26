@@ -19,6 +19,24 @@ El dashboard en Power BI replica esta lógica mediante una narrativa analítica 
 
 ---
 
+## Vista previa del dashboard
+
+El dashboard está organizado en 4 páginas con navegación tipo pestañas, siguiendo una narrativa en tres partes.
+
+### Presentación
+![Página de presentación](docs/images/01_presentacion.png)
+
+### Dimensión y Alcance de la Red
+![Parte 1: Cobertura](docs/images/02_cobertura.png)
+
+### Puntos Críticos de Saturación
+![Parte 2: Saturación](docs/images/03_saturacion.png)
+
+### Simulación de Escenarios
+![Parte 3: Simulación](docs/images/04_simulacion.png)
+
+---
+
 ## Arquitectura del proyecto
 
 ```
