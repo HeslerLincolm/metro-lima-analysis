@@ -1,4 +1,4 @@
-# Análisis de Capacidad y Afluencia — Metro de Lima, Línea 1
+# Análisis de la capacidad y la afluencia del Metro de Lima, Línea 1
 
 Simulación de colas y análisis de saturación basado en datos reales de afluencia de pasajeros, obtenidos del Portal de Datos Abiertos de OSITRAN. El proyecto combina Excel, SQL Server, Python y Power BI en un pipeline completo.
 
